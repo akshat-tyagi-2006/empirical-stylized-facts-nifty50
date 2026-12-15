@@ -60,7 +60,11 @@ for col in log_returns.columns:
     })
 
 summary_df = pd.DataFrame(summary_rows).set_index("Ticker")
-print(summary_df.sort_values("Sharpe", ascending=False))
+cols = [
+    "ADF_Price_p", "ADF_Ret_p", "Skewness", "Excess_Kurtosis",
+    "Ann_Return", "Ann_Vol", "Sharpe", "Sortino", "Max_Drawdown"
+]
+print(summary_df.sort_values("Sharpe", ascending=False)[cols].to_markdown())
 
 # 4. Verify Volatility Clustering & Leverage Effect on RELIANCE.NS
 rel = log_returns["RELIANCE.NS"]
