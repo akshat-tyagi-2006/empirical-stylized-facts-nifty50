@@ -17,9 +17,18 @@ An empirical econometric study testing the statistical properties of daily log r
 
 *(Assumes annualized risk-free rate $R_f = 6.5\%$ and 252 trading days/year.)*
 
-| Ticker | ADF Price ($p$) | ADF Return ($p$) | Skewness | Excess Kurtosis | Ann. Return | Ann. Vol | Sharpe | Sortino | Max Drawdown |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| *Paste your printed terminal table rows here* | | | | | | | | | |
+| Ticker        |   ADF_Price_p |   ADF_Ret_p |   Skewness |   Excess_Kurtosis |   Ann_Return |   Ann_Vol |   Sharpe |   Sortino |   Max_Drawdown |
+|:--------------|--------------:|------------:|-----------:|------------------:|-------------:|----------:|---------:|----------:|---------------:|
+| ICICIBANK.NS  |        0.9909 |           0 |     -0.076 |             10.32 |       0.188  |    0.2971 |    0.414 |     0.428 |        -0.4831 |
+| BHARTIARTL.NS |        0.9929 |           0 |      0.33  |              4.11 |       0.1811 |    0.2857 |    0.406 |     0.434 |        -0.4678 |
+| RELIANCE.NS   |        0.6017 |           0 |      0.219 |              9.13 |       0.1646 |    0.2682 |    0.371 |     0.382 |        -0.4509 |
+| LT.NS         |        0.9854 |           0 |     -0.198 |             10.53 |       0.1616 |    0.2657 |    0.363 |     0.375 |        -0.5444 |
+| SBIN.NS       |        0.9912 |           0 |      0.452 |             13.25 |       0.1607 |    0.3206 |    0.298 |     0.303 |        -0.5949 |
+| HDFCBANK.NS   |        0.4674 |           0 |     -0.312 |              9.99 |       0.116  |    0.2271 |    0.225 |     0.222 |        -0.4105 |
+| HINDUNILVR.NS |        0.312  |           0 |      0.566 |              7.34 |       0.1058 |    0.2197 |    0.186 |     0.198 |        -0.3764 |
+| INFY.NS       |        0.6228 |           0 |     -0.583 |              8.95 |       0.1038 |    0.2709 |    0.143 |     0.141 |        -0.4817 |
+| TCS.NS        |        0.5369 |           0 |     -0.055 |              3.78 |       0.0983 |    0.2437 |    0.137 |     0.138 |        -0.5339 |
+| ITC.NS        |        0.7044 |           0 |     -0.546 |             10.67 |       0.0695 |    0.2411 |    0.019 |     0.019 |        -0.5528 |
 
 ## Repository Structure
 
