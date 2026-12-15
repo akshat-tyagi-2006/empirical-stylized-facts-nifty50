@@ -11,7 +11,7 @@ An empirical econometric study testing the statistical properties of daily log r
 
 ## Diagnostic Visualizations
 
-![Stylized Facts Diagnostics](results/stylized_facts_diagnostics.png)
+![Stylized Facts Diagnostics](stylized_facts_diagnostics.png)
 
 ## Summary Risk & Distributional Metrics (2016–2026)
 
